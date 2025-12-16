@@ -1,6 +1,12 @@
 fastapi[standard]
 uvicorn
 torch
-transformers
+transformers>=4.52.0
 requests
-
+prometheus-fastapi-instrumentator
+accelerate
+datasets
+sqlalchemy>=2.0.0
+psycopg2-binary
+pandas
+optimum[onnxruntime]
