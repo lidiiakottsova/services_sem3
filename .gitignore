@@ -1,0 +1,32 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+*.egg-info/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+
+model/model_onnx/model.onnx_data
+model/model_onnx/model.onnx
+model/model_checkpoint/model.safetensors
+model/model_checkpoint/optimizer.pt
+*.onnx_data
+*.safetensors
+
+# Docker
+*.log
+
+# Jupyter
+.ipynb_checkpoints/
+
