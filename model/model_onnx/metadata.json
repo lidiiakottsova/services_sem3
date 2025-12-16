@@ -1,0 +1,10 @@
+{
+  "commit_hash": "d1b5ce38f3f2c2f1f19fc83d4d17827f8be8f371",
+  "model_save_date": "16.12.25",
+  "experiment_name": "new_model",
+  "source_model_path": "model/model_checkpoint",
+  "tokenizer_name": "ai-forever/rugpt3small_based_on_gpt2",
+  "export_timestamp": "2025-12-16T00:54:20.301445",
+  "model_architecture": "Qwen3ForCausalLM",
+  "format": "onnx"
+}
